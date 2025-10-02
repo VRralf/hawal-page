@@ -7,8 +7,11 @@ import ProductDetail from './pages/ProductDetail';
 import Cart from './pages/Cart';
 
 function App() {
+  // Detectar si estamos en GitHub Pages o desarrollo local
+  const basename = import.meta.env.DEV ? '/' : '/hawal-page';
+  
   return (
-    <Router>
+    <Router basename={basename}>
       <div className="flex flex-col min-h-screen">
         <Navbar />
         <main className="flex-grow">
