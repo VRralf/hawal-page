@@ -1,5 +1,19 @@
 # Hawal Store - PWA E-commerce
 
+[![Deploy Status](https://github.com/VRralf/hawal-page/actions/workflows/deploy.yml/badge.svg)](https://github.com/VRralf/hawal-page/actions/workflows/deploy.yml)
+
+Una Progressive Web App (PWA) moderna de tienda en línea construida con React, TypeScript, Tailwind CSS v4 y Framer Motion.
+
+🌐 **Demo en vivo**: https://vrralf.github.io/hawal-page/
+
+## 📚 Documentación
+
+- 🚀 **[Quick Start](./QUICKSTART.md)** - Publica en GitHub Pages en 5 minutos
+- 📖 **[Guía de Despliegue Completa](./DEPLOYMENT.md)** - Instrucciones detalladas paso a paso
+- 🔧 **[Despliegue Manual](./DEPLOYMENT_MANUAL.md)** - Alternativa con gh-pages
+- ⚡ **[Optimizaciones](./OPTIMIZATIONS.md)** - SEO, Performance y mejores prácticas
+- ✅ **[Checklist](./CHECKLIST.md)** - Pasos finales para activar GitHub Pagesore - PWA E-commerce
+
 Una Progressive Web App (PWA) moderna de tienda en línea construida con React, TypeScript, Tailwind CSS v4 y Framer Motion.
 
 ## � Documentación
